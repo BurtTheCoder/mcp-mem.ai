@@ -304,12 +304,6 @@ MemValidationError: invalid UUID format
 ```
 **Solution**: Ensure note/collection IDs are valid UUIDs from Mem.ai.
 
-## 📞 Support
-
-- 🐛 [Report Issues](https://github.com/yourusername/mcp-mem.ai/issues)
-- 💬 [Discussions](https://github.com/yourusername/mcp-mem.ai/discussions)
-- 📧 Email: support@example.com
-
 ---
 
 Built with ❤️ using [FastMCP](https://github.com/jlowin/fastmcp) and [Mem.ai](https://mem.ai)
